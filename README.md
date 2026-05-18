@@ -165,5 +165,4 @@ This project demonstrates:
 
 # Author
 
-Aditya Sharma  
-Data Engineering / Big Data Project
+Amitesh Mishra
